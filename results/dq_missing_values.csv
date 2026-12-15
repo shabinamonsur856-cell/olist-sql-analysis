@@ -1,0 +1,5 @@
+check_name,problem_rows
+delivered orders missing a delivery date,8
+products missing a category,610
+categories with no English translation,2
+orders with no payment record,1
